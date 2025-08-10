@@ -1,0 +1,429 @@
+body,html{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    outline: none;
+    font-size: 10px;
+    font-weight: 400;
+    font-family: sans-serif;
+    line-height: 1.5;
+    overflow-x: hidden;
+}
+
+.main-btn{
+    position: relative;
+   background:linear-gradient(to right , bisque ,wheat);
+    color: black;
+    z-index: 1;
+    overflow: hidden;
+    border: 1px solid rgb(0, 0, 0);
+    border-radius: 20px;
+    padding: 1rem 4.5rem;
+    font-weight: 600;
+    font-size: medium;
+    margin-top:1.5rem;
+}
+
+li a{
+    color: black;
+}
+
+ul{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+a,
+a:active,
+a:focus,
+a:hover,
+button{
+    text-decoration: none;
+}
+
+
+section{
+    padding: 5rem 0;
+
+}
+.section-title{
+    font-size: 4rem;
+    font-weight: 600;
+    margin-bottom: 2rem;
+    text-transform: capitalize;
+}
+
+.section-subtitle{
+    font-size: 1.6rem;
+    font-weight: 400;
+    max-width: 40%;
+    margin: auto;
+    margin-bottom:1.5rem;
+}
+
+.about .banner_section,
+.product .banner_section,
+.contact .banner_section{
+    background: url("../images/bg_image.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    padding-top: 17rem;
+    padding-bottom: 10rem;
+    min-height: auto;
+}
+.container, .header {
+    width: 100vw !important;
+    max-width: 100% !important;
+}
+
+.header {
+    position: absolute;
+    width: 100vw;     /* full screen width */
+    top: 0;
+    left: 0;
+    z-index: 2;
+    background-color: #A47148;
+    padding: 0.5rem 0; /* increased padding for height */
+}
+
+
+.header-scrolled{
+    position: fixed;
+    top: 0; /* Aligns to the very top when scrolled */
+    left:0;
+    right: 0;
+    width: 100%; /* Ensures full width when scrolled */
+    max-width: none; /* Removes max-width constraint, allowing full width */
+    margin: auto; /* Keep for centering if max-width was used, but less relevant for full width */
+    z-index: 999;
+    transition: 0.3s all ease-in-out;
+}
+
+.header .navbar-nav .nav-link {
+    font-size: 2rem;
+    text-transform: uppercase;
+    font-weight: 600;
+    padding: 0.8rem 2rem;
+    margin: 0 1rem;
+    position: relative;
+}
+
+.header .navbar-nav .nav-item:not(:last-child)::after {
+    content: "|";
+    position: absolute;
+    right: -1rem;
+    color: brown;
+    font-weight: bold;
+}
+
+.header .navbar-nav .nav-link:hover,
+.header .navbar-nav .nav-link:active {
+    background-color: burlywood;
+    border: 2px solid brown;
+    border-radius: 6px;
+    color: darkred;
+}
+
+.header .navbar-toggler{
+    color: bisque;
+    font-size: 2rem;
+    height: 2.7rem;
+    padding: 0;
+}
+
+
+.banner_section{
+    background: url("../images/banner_side/bg_image.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    min-height: 90vh;
+}
+
+.banner_section .carousel-item{
+    padding: 3rem 0;
+    height: 90vh;
+}
+
+h1{
+    height: 9vh;
+
+    text-align: center;
+
+}
+
+#head{
+    font-size: larger;
+    color: chocolate;
+    justify-content: center;
+}
+
+/* feature */
+.features_section .features_box{
+    background-color: transparent;
+    border: 0.15rem solid darksalmon;
+    padding:8rem 0;
+    transition: all 0.3s;
+}
+
+.features_section .features-icon-border{
+    background-color: transparent;
+
+    border: 0.2rem solid rgb(252, 236, 230);
+    padding:1.3rem 0;
+    display: inline-block;
+}
+
+.about-content{
+    font-size: medium;
+}
+.about_section img{
+    height:60vh;
+    width:100%;
+}
+.product_section{
+    padding: 5vh;
+}
+.product_section .product-card{
+    height: 45vh;
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    border: 0.2rem solid rgb(252, 236, 230);
+    padding: 2rem 1rem;
+    margin-bottom: 3vh;
+
+}
+
+.product_section .product-card .product-img{
+    height: 40vh;
+    margin-bottom:5rem ;
+    text-align: center;
+
+}
+
+.product_section .product-card h3{
+    color: brown;
+}
+
+.product_section .product-card span{
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: rgb(132, 107, 75);
+    margin-right: 0.5rem;
+}
+
+.product_section .product-card.product-detail{
+    position: absolute;
+    bottom: 22rem;
+    right: 0;
+    left: 0;
+    text-align: center;
+    padding: 5rem 1rem;
+
+}
+
+.footer_wrapper{
+    background-color:  bisque;
+    padding-top:5rem;
+    /* padding-bottom: 0rem; */
+    /* padding: 50rem; */
+}
+.footer_wrapper h4{
+    color: chocolate;
+    font-size: 3.5rem;
+    margin-bottom: 1.25rem;
+}
+
+.footer_wrapper h5{
+    color: chocolate;
+    font-size: 2.5rem;
+    margin-bottom: 1.25rem;
+}
+
+.footer_wrapper ul li{
+    margin-bottom: 0.5rem;
+    list-style: none;
+
+}
+
+.footer_wrapper .company_details{
+    font-size: 1.4rem;
+}
+
+.footer_wrapper .form-control{
+    font-size: 2rem;
+}
+
+.footer_wrapper .form-control:focus{
+    outline: none;
+    box-shadow: none;
+}
+
+.footer_wrapper .copyright-section{
+    background-color: chocolate;
+    text-align: center;
+}
+
+.footer_wrapper .copyright-section p{
+    margin-top: 0;
+    padding: 3rem 0;
+    margin-top: 1rem;
+    line-height: 0;
+    color: beige;
+}
+
+.product .main-btn{
+    font-size: medium;
+}
+
+button:hover{
+    color: beige;
+    font-size: large;
+}
+
+/* Adjusted contact section styles */
+.contact-section{
+    width: 100%; /* Ensure it takes full width initially */
+    display: flex; /* Use flexbox for centering content */
+    flex-direction: column; /* Stack items vertically */
+    align-items: center; /* Center horizontally */
+    margin-top: 6rem;
+}
+
+.contact .content-box{
+    font-size: large;
+}
+
+.contact .form-control:focus{
+    border: 2px solid darksalmon;
+    outline: none;
+    box-shadow: none;
+}
+
+.contact .contact-form {
+    background-color: #f3dac9;
+    padding: 3rem;
+    /* max-width: 200px;  This was too small, increasing */
+    max-width: 700px; /* Increased max-width for better form layout */
+    margin: auto; /* Center the form */
+    box-shadow: 0 0.2rem 1.5rem rgb(0 0 0 / 4%);
+    border-radius: 10px;
+    border: 2px solid black;
+    /* width: 10%; This was problematic, removed */
+    width: 90%; /* Adjusted to be more responsive */
+}
+
+
+.contact .form-control{
+    border: 2px solid darksalmon;
+    font-size: large;
+}
+
+.Login_section{
+    text-align: center;
+}
+.form{
+    background-color:  #f3dac9;
+    border: 2px solid black;
+    text-align: center;
+    padding: 30px;
+}
+
+.form_login{
+    width: 600px;
+    padding: 40px;
+    border: 2px solid black;
+    border-radius: 12px;
+    background-color:#f3dac9;
+    color: black;
+    font-size: larger;
+    font-weight: bold;
+    margin-top: 0;
+}
+
+.form-section label{
+    font-size: x-large;
+    font-weight:400;
+}
+
+.form-section .form-group{
+    padding-top: 7%;
+}
+
+.form-section .form-control{
+    font-size:large;
+    border: 2px solid darksalmon;
+}
+
+.form-section .form-control:focus{
+    border: 2px solid darksalmon;
+    outline: none;
+    box-shadow: none;
+}
+
+#scrollTopBtn {
+    display: none; /* Hidden by default */
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 99;
+    border: none;
+    outline: none;
+    background-color: burlywood;
+    color: white;
+    cursor: pointer;
+    padding: 15px;
+    border-radius: 50%;
+    font-size: 18px;
+  }
+
+  #scrollTopBtn:hover {
+    background-color: darksalmon;
+  }
+
+
+  .error-message {
+    color: red;
+    font-size: 14px;
+    margin-top: 5px;
+  }
+
+/* Added media queries for responsiveness */
+@media (max-width: 991px) {
+    .contact .contact-form {
+        max-width: 90%; /* Wider on smaller desktops/tablets */
+    }
+}
+
+@media (max-width: 767px) {
+    .contact .contact-form {
+        max-width: 95%; /* Even wider on tablets/mobiles */
+        padding: 2rem;
+    }
+
+    .section-subtitle {
+        max-width: 80%; /* Adjust subtitle width for smaller screens */
+    }
+
+    .footer_wrapper .col-lg-3 {
+        margin-bottom: 30px; /* Add some space between footer columns on smaller screens */
+    }
+}
+
+@media (max-width: 575px) {
+    .contact .contact-form {
+        padding: 5.5rem;
+    }
+    .footer_wrapper h4,
+    .footer_wrapper h5 {
+        font-size: 2.8rem; /* Slightly smaller headings in footer on very small screens */
+    }
+    .footer_wrapper p,
+    .footer_wrapper ul li {
+        font-size: 14px; /* Smaller text in footer on very small screens */
+    }
+}
